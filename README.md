@@ -28,7 +28,7 @@ Gioca subito online dal tuo browser mobile o desktop:
 ### Esecuzione in Locale
 1. Clona il repository:
 ```bash
-git clone [https://github.com/davide-raimondi/brain-duel.git](https://github.com/davide-raimondi/brain-duel.git)
+git clone https://github.com/davide-raimondi/brain-duel.git
 ```
 2. Apri il file `index.html` in qualsiasi browser moderno.
 
