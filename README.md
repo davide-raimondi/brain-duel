@@ -2,6 +2,11 @@
 
 *Fast general-knowledge trivia game for mobile, with solo mode and local 1v1 pass-and-play.*
 
+
+<p align="center">
+  <img src="https://image.thum.io/get/width/540/https://davide-raimondi.github.io/brain-duel/" alt="Schermata di brain-duel" width="320" />
+</p>
+
 > Trivia game di cultura generale veloce, interattivo e ottimizzato per dispositivi mobile.
 
 [![Gioca Ora](https://img.shields.io/badge/GIOCA%20ORA-Live%20su%20GitHub%20Pages-success?style=for-the-badge&logo=github)](https://davide-raimondi.github.io/brain-duel/)
